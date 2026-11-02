@@ -1,66 +1,51 @@
 # Snake 2
 
-Snake Gruppenarbeit Prog1.
+Prog1 group project built with Java Swing and Maven.
+The skeleton opens a window; the team will implement the game logic.
 
-Gemeinsames Java-Swing-Projekt mit Maven. Das Grundgeruest oeffnet ein Fenster;
-die Spiellogik wird vom Team entwickelt.
+## Build and run
 
-## Starten
-
-Voraussetzungen: JDK 17 oder neuer und Maven 3.9 oder neuer.
+Install JDK 17 or newer and Maven 3.9 or newer.
 
 ```sh
 mvn clean package
 java -jar target/snake2-1.0-SNAPSHOT.jar
 ```
 
-Alternativ das Maven-Projekt in der IDE importieren und `snake2.Main` starten.
+Alternatively, import the Maven project into your IDE and run `snake2.Main`.
 
-## Aufgabenbereiche
+## Team and packages
 
-| Package | Bereich | Team |
-| --- | --- | --- |
-| `snake2.gameboard` | Game Board & Game Loop | Samed / Leard |
-| `snake2.movement` | Snake Movement & Controls | Da-Hye |
-| `snake2.food` | Food & Scoring System | Ebtisam |
-| `snake2.collision` | Collision Detection & Game States | Lejna |
-| `snake2.features` | Extended Features | Alle |
+| Package | Responsibility | Contributor(s) | Personal branch |
+| --- | --- | --- | --- |
+| `snake2.gameboard` | Game Board & Game Loop | Leard | `gameboard/leard` |
+| `snake2.gameboard` | Game Board & Game Loop | Samed | `gameboard/samed` |
+| `snake2.movement` | Snake Movement & Controls | Da-Hye | `movement/da-hye` |
+| `snake2.food` | Food & Scoring System | Ebtisam | `food/ebtisam` |
+| `snake2.collision` | Collision Detection & Game States | Lejna | `collision/lejna` |
+| `snake2.features` | Extended Features | Everyone | `features/name-description` |
 
-Alle Packages liegen unter `src/main/java/snake2/`.
-Die Zuordnung beschreibt Verantwortlichkeiten, keine Schreibsperren.
+All packages are under `src/main/java/snake2/`.
+Responsibilities are coordination guidelines, not folder access restrictions.
+Every branch contains the entire project, not just one person's package.
 
-## Zusammenarbeit
+## Working together
 
-- `main` enthaelt die gemeinsame funktionierende Version.
-- Jede Person arbeitet auf einem eigenen Branch, zum Beispiel
-  `gameboard/leard`, `gameboard/samed`, `movement/da-hye`,
-  `food/ebtisam` oder `collision/lejna`.
-- Fuer weitere Aufgaben neue Branches von aktuellem `main` erstellen:
-  `features/name-kurze-beschreibung`.
-- Aenderungen ueber einen Pull Request nach `main` zusammenfuehren.
-- Vor dem Merge bauen und die betroffene Funktion ausprobieren.
-- Keine verpflichtenden Reviews; jeder darf eigene funktionierende PRs mergen.
-- Bei Aenderungen an fremden Bereichen freiwillig Ruecksprache halten.
-- Groessere gemeinsame Features vorher kurz im Team absprechen.
-- Leard arbeitet regulaer am Gameboard mit und verwaltet zusaetzlich GitHub.
-  Er ist nicht der alleinige Code-Freigeber.
+Use English for documentation, comments, UI text, commit messages and pull requests.
+Use descriptive English names for new classes, methods and variables.
 
-Beispiel fuer eine neue Aufgabe:
+- Develop on your own branch and submit changes to `main` through a pull request (PR).
+- Keep PRs small and build and run the combined project before merging.
+- Reviews are optional. Contributors with write access may merge their own working PRs.
+- Leard contributes to the gameboard and also administers GitHub; he is not the sole approver.
+- Coordinate changes to shared files, especially between Samed and Leard.
+- Agree on class names, method signatures and data types across packages before integration.
+- Discuss larger shared features briefly before starting.
 
-```sh
-git switch main
-git pull
-git switch -c features/mein-name-meine-aufgabe
-git add .
-git commit -m "Beschreibe die Aenderung"
-git push -u origin features/mein-name-meine-aufgabe
-```
+**Follow [CONTRIBUTING.md](CONTRIBUTING.md) for the complete step-by-step branch and merge guide**, including commands, GitHub buttons, conflicts and a worked example.
 
-Danach auf GitHub einen Pull Request nach `main` oeffnen.
+## Repository administration
 
-## Repository-Verwaltung
-
-Teammitglieder unter Settings > Collaborators einladen.
-Keine erforderlichen Reviews oder CODEOWNERS-Freigaben einrichten.
-Der PR-Ablauf ist eine Teamvereinbarung; dieses Grundgeruest erzwingt
-keine Branch-Schutzregeln.
+Invite teammates through Settings > Collaborators.
+No required reviews or CODEOWNERS approvals are configured.
+The PR workflow is a team agreement; direct pushes to `main` are not technically blocked.

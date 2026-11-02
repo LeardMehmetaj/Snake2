@@ -1,4 +1,4 @@
 /**
- * Gemeinsamer Aufgabenbereich: alle Teammitglieder.
+ * Contributors: all team members.
  */
 package snake2.features;

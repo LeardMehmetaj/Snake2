@@ -1,4 +1,4 @@
 /**
- * Gemeinsamer Aufgabenbereich: Da-Hye.
+ * Contributors: Da-Hye.
  */
 package snake2.movement;

@@ -1,4 +1,4 @@
 /**
- * Gemeinsamer Aufgabenbereich: Samed und Leard.
+ * Contributors: Samed and Leard.
  */
 package snake2.gameboard;

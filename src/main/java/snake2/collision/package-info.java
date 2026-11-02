@@ -1,4 +1,4 @@
 /**
- * Gemeinsamer Aufgabenbereich: Lejna.
+ * Contributors: Lejna.
  */
 package snake2.collision;

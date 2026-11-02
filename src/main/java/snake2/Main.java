@@ -4,7 +4,7 @@ import javax.swing.JFrame;
 import javax.swing.SwingUtilities;
 import snake2.gameboard.GamePanel;
 
-/** Startpunkt der gemeinsamen Swing-Anwendung. */
+/** Entry point for the shared Swing application. */
 public final class Main {
     private Main() {}
 

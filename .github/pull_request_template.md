@@ -1,10 +1,12 @@
-## Aenderung
-Was wurde umgesetzt?
+## Changes
+What does this PR implement?
 
-## Geprueft
-- [ ] Projekt baut mit `mvn clean package`.
-- [ ] Betroffene Funktion manuell ausprobiert.
+## Validation
+- [ ] Integrated the latest main into this branch.
+- [ ] Built the project with `mvn clean package`.
+- [ ] Ran the application and checked the affected behavior.
+- [ ] Checked Files changed for unintended edits.
 
-## Abstimmung
-Falls andere Bereiche betroffen sind: kurz beschreiben.
-Ein Review ist freiwillig.
+## Coordination
+Mention affected packages, shared interfaces or dependencies.
+Reviews are optional. Use a regular merge commit for reusable personal branches.

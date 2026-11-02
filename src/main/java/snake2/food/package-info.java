@@ -1,4 +1,4 @@
 /**
- * Gemeinsamer Aufgabenbereich: Ebtisam.
+ * Contributors: Ebtisam.
  */
 package snake2.food;
