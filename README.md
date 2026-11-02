@@ -1,7 +1,6 @@
 # Snake 2
 
 Prog1 group project built with Java Swing and Maven.
-The skeleton opens a window; the team will implement the game logic.
 
 ## Build and run
 
@@ -31,21 +30,11 @@ Every branch contains the entire project, not just one person's package.
 
 ## Working together
 
-Use English for documentation, comments, UI text, commit messages and pull requests.
-Use descriptive English names for new classes, methods and variables.
-
 - Develop on your own branch and submit changes to `main` through a pull request (PR).
 - Keep PRs small and build and run the combined project before merging.
 - Reviews are optional. Contributors with write access may merge their own working PRs.
-- Leard contributes to the gameboard and also administers GitHub; he is not the sole approver.
-- Coordinate changes to shared files, especially between Samed and Leard.
-- Agree on class names, method signatures and data types across packages before integration.
+- Leard contributes to the gameboard and also administers GitHub
+- Coordinate changes to shared files
 - Discuss larger shared features briefly before starting.
 
 **Follow [CONTRIBUTING.md](CONTRIBUTING.md) for the complete step-by-step branch and merge guide**, including commands, GitHub buttons, conflicts and a worked example.
-
-## Repository administration
-
-Invite teammates through Settings > Collaborators.
-No required reviews or CODEOWNERS approvals are configured.
-The PR workflow is a team agreement; direct pushes to `main` are not technically blocked.
