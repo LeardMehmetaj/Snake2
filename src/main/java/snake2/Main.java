@@ -1,22 +1,12 @@
 package snake2;
 
-import javax.swing.JFrame;
-import javax.swing.SwingUtilities;
-import snake2.gameboard.GamePanel;
+import javafx.application.Application;
 
-/** Entry point for the shared Swing application. */
+// starts the game, separate class so the jar runs without extra javafx flags
 public final class Main {
     private Main() {}
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> {
-            JFrame window = new JFrame("Snake 2");
-            window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-            window.setContentPane(new GamePanel());
-            window.pack();
-            window.setLocationRelativeTo(null);
-            window.setResizable(false);
-            window.setVisible(true);
-        });
+        Application.launch(SnakeApp.class, args);
     }
 }

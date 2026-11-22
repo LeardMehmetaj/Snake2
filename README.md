@@ -1,6 +1,6 @@
 # Snake 2
 
-Prog1 group project built with JavaFx and Maven.
+Prog1 group project built with JavaFX and Maven.
 
 ## Build and run
 
@@ -11,7 +11,13 @@ mvn clean package
 java -jar target/snake2-1.0-SNAPSHOT.jar
 ```
 
-Alternatively, import the Maven project into your IDE and run `snake2.Main`.
+Or run it straight from Maven with `mvn javafx:run`.
+JavaFX is downloaded by Maven, so no separate JavaFX install is needed.
+In an IDE, import the Maven project and run `snake2.Main`.
+
+## Controls
+
+None yet. The snake only moves forward; steering is added in `snake2.movement`.
 
 ## Team and packages
 
@@ -29,11 +35,11 @@ Every branch contains the entire project, not just one person's package.
 
 ## Working together
 
-- Code in your Branch then call it in Main.py which will run the game
+- Code in your Branch then call it in `Main.java` which will run the game
 - Keep pushes and commits small by working the entire session local on your device then push all at once when done
 - Reviews are optional. 
 - Leard contributes to the gameboard and also administers GitHub
 - Coordinate changes to shared files
 - Discuss larger shared features briefly before starting.
 
-**Follow [CONTRIBUTING.md](CONTRIBUTING.md) for the complete step-by-step branch and merge guide**, including commands, GitHub buttons, conflicts and a worked example.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branch, pull request and merge steps.
