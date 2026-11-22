@@ -42,4 +42,4 @@ Every branch contains the entire project, not just one person's package.
 - Coordinate changes to shared files
 - Discuss larger shared features briefly before starting.
 
-**Follow [CONTRIBUTING.md](CONTRIBUTING.md) for the complete step-by-step branch and merge guide**, including commands, GitHub buttons, conflicts and a worked example.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branch, pull request and merge steps.
