@@ -34,7 +34,7 @@ git merge origin/main
 
 ## Save and upload your work
 
-Check that the game still builds and runs:
+Do this once at the end of your work session. First check that the game still builds and runs:
 
 ```sh
 mvn clean package
@@ -80,7 +80,7 @@ if stuck `git merge --abort` cancels the merge and nothing is lost.
 
 ## Rules
 
-- Commit small steps often, don't wait until everything is done.
+- Work locally during your session and push everything at once when you're done.
 - Never force-push to `main` or someone else's branch.
 - Talk to the team before changing code in someone else's package.
 - Keep code simple and comments short.
