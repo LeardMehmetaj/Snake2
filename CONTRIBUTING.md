@@ -10,7 +10,7 @@
 Git merges changes to files; it does not automatically connect Java components.
 A movement class and a gameboard class can merge without conflicts yet still need
 compatible methods and calls in the game loop. Agree on these interfaces together.
-Leard and Samed coordinate gameboard integration, but everyone is responsible for
+Leard coordinates gameboard integration, but everyone is responsible for
 making their component work with the shared project.
 
 ## 2. Get the project and select your branch
@@ -150,8 +150,7 @@ Again, substitute your own branch. Commit unfinished work before switching.
    Git applies her changes without replacing main with an old full copy.
 4. Lejna brings main into `collision/lejna`, integrates and tests collision
    behavior, then merges her PR.
-5. Samed and Leard follow the same steps on their separate gameboard branches.
-   They coordinate changes to the same gameboard files and connect component
+5. Leard follows the same steps on `gameboard/leard` and connects component
    calls through agreed interfaces.
 
 This is an example, not a required merge order. If a change depends on a method

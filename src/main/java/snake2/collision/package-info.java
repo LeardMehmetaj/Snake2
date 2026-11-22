@@ -1,4 +1,2 @@
-/**
- * Contributors: Lejna.
- */
+// collision - Lejna
 package snake2.collision;

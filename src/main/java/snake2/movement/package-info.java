@@ -1,4 +1,2 @@
-/**
- * Contributors: Da-Hye.
- */
+// movement and controls - Da-Hye
 package snake2.movement;

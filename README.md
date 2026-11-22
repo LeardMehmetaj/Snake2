@@ -1,6 +1,6 @@
 # Snake 2
 
-Prog1 group project built with Java Swing and Maven.
+Prog1 group project built with JavaFX and Maven.
 
 ## Build and run
 
@@ -11,14 +11,19 @@ mvn clean package
 java -jar target/snake2-1.0-SNAPSHOT.jar
 ```
 
-Alternatively, import the Maven project into your IDE and run `snake2.Main`.
+Or run it straight from Maven with `mvn javafx:run`.
+JavaFX is downloaded by Maven, so no separate JavaFX install is needed.
+In an IDE, import the Maven project and run `snake2.Main`.
+
+## Controls
+
+None yet. The snake only moves forward; steering is added in `snake2.movement`.
 
 ## Team and packages
 
 | Package | Responsibility | Contributor(s) | Personal branch |
 | --- | --- | --- | --- |
 | `snake2.gameboard` | Game Board & Game Loop | Leard | `gameboard/leard` |
-| `snake2.gameboard` | Game Board & Game Loop | Samed | `gameboard/samed` |
 | `snake2.movement` | Snake Movement & Controls | Da-Hye | `movement/da-hye` |
 | `snake2.food` | Food & Scoring System | Ebtisam | `food/ebtisam` |
 | `snake2.collision` | Collision Detection & Game States | Lejna | `collision/lejna` |
@@ -33,7 +38,7 @@ Every branch contains the entire project, not just one person's package.
 - Develop on your own branch and submit changes to `main` through a pull request (PR).
 - Keep PRs small and build and run the combined project before merging.
 - Reviews are optional. Contributors with write access may merge their own working PRs.
-- Leard contributes to the gameboard and also administers GitHub
+- Leard owns the gameboard and also administers GitHub
 - Coordinate changes to shared files
 - Discuss larger shared features briefly before starting.
 
