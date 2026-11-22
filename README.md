@@ -35,10 +35,10 @@ Every branch contains the entire project, not just one person's package.
 
 ## Working together
 
-- Develop on your own branch and submit changes to `main` through a pull request (PR).
-- Keep PRs small and build and run the combined project before merging.
-- Reviews are optional. Contributors with write access may merge their own working PRs.
-- Leard owns the gameboard and also administers GitHub
+- Code in your Branch then call it in `Main.java` which will run the game
+- Keep pushes and commits small by working the entire session local on your device then push all at once when done
+- Reviews are optional. 
+- Leard contributes to the gameboard and also administers GitHub
 - Coordinate changes to shared files
 - Discuss larger shared features briefly before starting.
 
