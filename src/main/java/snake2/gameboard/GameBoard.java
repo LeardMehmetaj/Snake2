@@ -1,5 +1,5 @@
 package snake2.gameboard;
-
+import snake2.food.Food;
 import javafx.scene.canvas.Canvas;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.paint.Color;
@@ -19,7 +19,7 @@ public class GameBoard {
 
     private final Canvas canvas = new Canvas(col * CellSize, rows * CellSize);
     private TestSnake snake;
-
+   private Food food = new Food();
     public Canvas getCanvas() {
         return canvas;
     }
@@ -44,7 +44,8 @@ public class GameBoard {
             double y = i * CellSize + 0.5;
             g.strokeLine(0, y, canvas.getWidth(), y);
         }
-
+        g.setFill(Color.RED);
+         fillSquare(g, food.getX(), food.getY());
         if (snake != null) {
             for (int i = 0; i < snake.getLength(); i++) {
                 // head is lighter
